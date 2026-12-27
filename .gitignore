@@ -1,0 +1,26 @@
+# C/C++ compiled binaries
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.ilk
+*.pdb
+*.idb
+
+# Build directories
+build/
+out/
+
+# Dev-C++ user-specific window layout
+*.layout
+
+# Local editor settings
+.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
